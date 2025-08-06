@@ -19,3 +19,7 @@ Built with Python, Scapy, and PyQt5, it lets you:
 
 ```bash
 python packetforge.py
+
+## 🖥️ Screenshot
+
+![Screenshot](screenshot.png)
