@@ -22,6 +22,6 @@ Built with Python, Scapy, and PyQt5, it lets you:
 ## 🚀 Run the App
 
 ```bash
-python packetforge.py
+python easypacketforge.py
 
 
